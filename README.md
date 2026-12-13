@@ -1,6 +1,6 @@
 # Taedri CodeGraph
 
-> **STOP-SHIP — NOT APPROVED FOR PUBLIC OR PAID PRODUCTION SAAS.** The runnable
+> **STOP-SHIP: NOT APPROVED FOR PUBLIC OR PAID PRODUCTION SAAS.** The runnable
 > surfaces in this repository are a local developer preview and a candidate for a
 > separately approved, controlled single-node private alpha. They are not an activated
 > service or a GA deployment; `serves_truth=false` remains controlling.
@@ -242,7 +242,7 @@ both successful and failed retrieval cases with raw query receipts.
 The [18,608-word Code Entity Description Atlas](docs/spec/TAEDRI_CODE_ENTITY_DESCRIPTION_ATLAS.md)
 is now part of the repository. Its implementation direction uses typed long tables,
 content-addressed payloads, immutable production attempts, assertion and lineage rows,
-explicit materialization states, and role-scoped views—not an ever-widening entity
+explicit materialization states, and role-scoped views, not an ever-widening entity
 table.
 
 The executable follow-up adds subject-local adaptive enrichment and overlapping
@@ -354,8 +354,8 @@ sets `efficacy_claimable` to `false`; it validates the worker, not the SaaS bene
 The strict-v2 evidence compares two plainly defined conditions under the same task, provider,
 model, seed, output bound, and checked execution verifier:
 
-- **A — all descriptions:** the model sees descriptions of all 11 released primitives.
-- **B — locally retrieved descriptions:** deterministic local BM25 ranks the
+- **A, all descriptions:** the model sees descriptions of all 11 released primitives.
+- **B, locally retrieved descriptions:** deterministic local BM25 ranks the
   descriptions against the task text, then sends a smaller relevance-ordered set of
   up to 1, 2, 4, or 8 descriptions with condition-local opaque handles.
 
@@ -429,3 +429,11 @@ Tenant authorization and a local persistent HTTP/worker path execute with the
 single-node SQLite adapter.
 
 No project license has been selected yet; all rights are reserved until one is added.
+
+## Related Teleion Labs & PIU-Bench Research
+
+- **PIU-Bench (Practical Investigative Understanding in Thinking Systems):** [https://benchmarks.teleionlabs.com/investigation/](https://benchmarks.teleionlabs.com/investigation/)
+- **TAEDRI & Baltor Evaluation Monograph (PDF):** [https://papers.tayloramarel.com/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf](https://papers.tayloramarel.com/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf)
+- **Baltor & Loop Engine Platform:** [https://baltor.ai/](https://baltor.ai/) · [Fenced Task Loop](https://github.com/aidonerightcorp/fenced-task-loop)
+- **Continuously Variable PACER:** [https://benchmarks.teleionlabs.com/pacer/](https://benchmarks.teleionlabs.com/pacer/)
+- **Full Teleion Labs Portfolio:** [https://benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/)
