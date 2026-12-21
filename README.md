@@ -430,6 +430,16 @@ single-node SQLite adapter.
 
 No project license has been selected yet; all rights are reserved until one is added.
 
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+`TaedriCodeGraph` supplies evidence-backed **CodeGraph** entities, AST occurrences, and provenance-scoped relation assertions into the **CodeGraph + DocGraph -> `org-brain-generator` `v0.8.0` Multi-Silo Org Brain pipeline**, pairing canonical sidecar identities with continuous `0-100%` (`0-100`) Analog Confidence, Signal Strength, and Contention projections calibrated around **`70%` (`70/100`) Default Usable Confidence** (retaining sub-`70%` candidate links and competing assertions in the manifold with their exact `0-100` score).
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - Pure-stdlib `v0.8.0` Multi-Silo Analog `0-100` Epistemic Org Brain generator (`37+` CLI subcommands, Obsidian vault sync, STDIO + HTTP `/mcp/v1` MCP server).
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based continuous `0-100%` Analog Confidence, Signal Strength, and Contention playgrounds.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader) - Calibrate organizational context signals across continuous `0-100` epistemic levels (`70%` Default Usable Confidence).
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain Context Vault tiers.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) - Foundational canonical CBOR, AST, FTS5/BM25, SimHash/MinHash LSH, and capsule DAG references.
+
 ## Related Teleion Labs & PIU-Bench Research
 
 - **PIU-Bench (Practical Investigative Understanding in Thinking Systems):** [https://benchmarks.teleionlabs.com/investigation/](https://benchmarks.teleionlabs.com/investigation/)

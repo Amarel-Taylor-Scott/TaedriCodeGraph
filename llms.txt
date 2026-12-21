@@ -1,0 +1,25 @@
+# Taedri CodeGraph
+
+> Evidence-backed CodeGraph toolkit (`taedri_codegraph` / `tcg`) providing canonical-CBOR sidecar identities, non-executing Python AST ingestion, immutable published epochs, SQLite exact/FTS5/SimHash-MinHash-LSH/adjacency projections, and proof-carrying primitive capsules feeding the Multi-Silo Analog 0-100 Org Brain pipeline.
+
+## Core Documentation & Entry Points
+
+- [README.md](README.md): Architecture, quickstart, 10 architectural invariants, real-package benchmarks, primitive capsule registry, and project status.
+- [SKILL.md](SKILL.md): Agent skill quickstart, CodeGraph + DocGraph -> `org-brain-generator` `v0.8.0` Multi-Silo pipeline integration (`70%` / `70/100` Default Usable Confidence), and guardrails.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Foundational RFC 8949 CBOR, static AST analysis, BM25/FTS5, SimHash/MinHash LSH, and content-addressed DAG references.
+- [AGENTS.md](AGENTS.md): Evidence separation, sidecar identity, and verification invariants.
+- [CONTRIBUTING.md](CONTRIBUTING.md): Contribution guidelines.
+- [SECURITY.md](SECURITY.md): Security disclosure and non-execution analysis posture.
+
+## Architecture & Guides
+
+- [First Vertical Slice Spec](docs/spec/FIRST_VERTICAL_SLICE.md): Implemented CodeGraph boundary and invariant specification.
+- [Universal Representation Architecture](docs/architecture/UNIVERSAL_REPRESENTATION_ARCHITECTURE.md): Typed long-table representation variants and lineage model.
+- [Primitive Retrieval Programs](docs/guides/PRIMITIVE_RETRIEVAL_PROGRAMS.md): Versioned exact -> sparse -> semantic -> structural retrieval lanes.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Pure-stdlib composable `v0.8.0` Multi-Silo Analog `0-100` Epistemic Org Brain generator fusing CodeGraph + DocGraph signals (`70%` Default Usable Confidence) with `37+` CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based continuous `0-100%` Analog Confidence, Signal Strength, and Contention playgrounds.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Calibrate organizational documents and repository signals across continuous `0-100` epistemic scales with `70/100` (`70%`) Default Usable Confidence.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain Context Vault tiers weighted by Indexed Context Signals (`0-100` Confidence & Strength).
