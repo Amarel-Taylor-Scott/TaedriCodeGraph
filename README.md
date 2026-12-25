@@ -437,7 +437,7 @@ No project license has been selected yet; all rights are reserved until one is a
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - Pure-stdlib `v0.8.0` Multi-Silo Analog `0-100` Epistemic Org Brain generator (`37+` CLI subcommands, Obsidian vault sync, STDIO + HTTP `/mcp/v1` MCP server).
 - [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based continuous `0-100%` Analog Confidence, Signal Strength, and Contention playgrounds.
 - [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader) - Calibrate organizational context signals across continuous `0-100` epistemic levels (`70%` Default Usable Confidence).
-- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain Context Vault tiers.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 - [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) - Foundational canonical CBOR, AST, FTS5/BM25, SimHash/MinHash LSH, and capsule DAG references.
 
 ## Related Teleion Labs & PIU-Bench Research
